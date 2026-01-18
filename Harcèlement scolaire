@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Harcèlement scolaire : comprendre pour agir</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background-color: #f3f5f7;
+            color: #2c2c2c;
+            line-height: 1.7;
+        }
+        header {
+            background-color: #3f5c8a;
+            color: white;
+            padding: 40px 20px;
+            text-align: center;
+        }
+        section {
+            max-width: 1000px;
+            margin: 25px auto;
+            background: white;
+            padding: 35px;
+            border-radius: 8px;
+        }
+        h2 {
+            color: #3f5c8a;
+            margin-top: 0;
+        }
+        h3 {
+            color: #2f4f7f;
+        }
+        .important {
+            background-color: #eef2f8;
+            border-left: 6px solid #3f5c8a;
+            padding: 20px;
+            margin: 25px 0;
+        }
+        ul {
+            margin-left: 25px;
+        }
+        footer {
+            text-align: center;
+            padding: 25px;
+            font-size: 0.9em;
+            color: #555;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>Le harcèlement scolaire</h1>
+    <p>Un travail de prise de conscience pour comprendre, prévenir et agir</p>
+</header>
+
+<section>
+    <h2>Introduction</h2>
+    <p>
+        Le harcèlement scolaire est un problème grave qui touche de nombreux élèves.
+        Il ne s’agit pas de simples disputes ou de plaisanteries, mais de violences répétées
+        qui peuvent détruire la confiance, la santé mentale et le parcours scolaire d’une personne.
+    </p>
+    <p>
+        Comprendre le harcèlement, c’est déjà faire un premier pas pour le combattre.
+        Ce site a pour but de sensibiliser, d’expliquer et d’encourager chacun à agir.
+    </p>
+</section>
+
+<section>
+    <h2>Qu’est-ce que le harcèlement scolaire ?</h2>
+    <p>
+        On parle de harcèlement scolaire lorsque trois éléments sont réunis :
+    </p>
+    <ul>
+        <li>Des actes <strong>répétés</strong></li>
+        <li>Une <strong>intention de faire du mal</strong></li>
+        <li>Un <strong>déséquilibre de pouvoir</strong> (la victime a du mal à se défendre)</li>
+    </ul>
+    <p>
+        La victime se sent souvent seule, impuissante et incomprise.
+    </p>
+</section>
+
+<section>
+    <h2>Les différentes formes de harcèlement</h2>
+
+    <h3>🔹 Harcèlement verbal</h3>
+    <p>
+        Le harcèlement verbal utilise les mots pour blesser. Il est parfois minimisé,
+        mais ses conséquences peuvent être très graves.
+    </p>
+    <div class="important">
+        Exemples : insultes répétées, moqueries sur le physique, l’origine, la façon de parler,
+        surnoms humiliants.
+    </div>
+
+    <h3>🔹 Harcèlement physique</h3>
+    <p>
+        Il s’agit de violences visibles qui portent atteinte au corps et aux biens.
+    </p>
+    <div class="important">
+        Exemples : coups, bousculades, vols d’affaires, dégradations de matériel,
+        enfermement ou menaces physiques.
+    </div>
+
+    <h3>🔹 Harcèlement psychologique</h3>
+    <p>
+        Ce type de harcèlement est parfois invisible, mais très destructeur.
+        Il vise à isoler et à dévaloriser la victime.
+    </p>
+    <div class="important">
+        Exemples : exclusion volontaire, chantage, rumeurs, manipulation,
+        faire croire à la victime qu’elle ne vaut rien.
+    </div>
+
+    <h3>🔹 Cyberharcèlement</h3>
+    <p>
+        Le cyberharcèlement prolonge le harcèlement en dehors de l’école.
+        Il est d’autant plus dangereux qu’il peut être constant et public.
+    </p>
+    <div class="important">
+        Exemples : messages insultants, photos humiliantes, faux comptes,
+        menaces en ligne, diffusion de rumeurs.
+    </div>
+</section>
+
+<section>
+    <h2>L’effet de groupe : un mécanisme central</h2>
+    <p>
+        Le harcèlement s’appuie souvent sur le groupe. Même sans agir directement,
+        les témoins influencent fortement la situation.
+    </p>
+
+    <ul>
+        <li>
+            <strong>Les témoins passifs</strong> : ils voient mais ne disent rien.
+            Leur silence peut être interprété comme une approbation.
+        </li>
+        <li>
+            <strong>Les témoins actifs</strong> : ils rient, encouragent, filment ou partagent.
+            Ils aggravent le harcèlement.
+        </li>
+        <li>
+            <strong>Les témoins protecteurs</strong> : ils soutiennent la victime,
+            refusent de participer et alertent un adulte.
+        </li>
+    </ul>
+
+    <div class="important">
+        Le harcèlement ne peut pas exister sans le regard du groupe.
+        Changer le comportement des témoins peut tout changer.
+    </div>
+</section>
+
+<section>
+    <h2>Le lien avec la pyramide de Maslow</h2>
+    <p>
+        Selon la pyramide de Maslow, chaque être humain a des besoins fondamentaux
+        pour se sentir bien et se construire.
+        Le harcèlement empêche la satisfaction de ces besoins essentiels.
+    </p>
+
+    <h3>🛡️ Besoin de sécurité</h3>
+    <p>
+        La victime vit dans la peur : peur de venir à l’école, peur des autres,
+        peur du lendemain.
+    </p>
+
+    <h3>🤝 Besoin d’appartenance</h3>
+    <p>
+        Être rejeté ou humilié empêche de se sentir accepté dans un groupe.
+        La victime se sent exclue et seule.
+    </p>
+
+    <h3>💬 Besoin d’estime de soi</h3>
+    <p>
+        Les remarques négatives répétées détruisent la confiance en soi
+        et l’image que l’on a de sa propre valeur.
+    </p>
+
+    <h3>🎯 Besoin d’accomplissement personnel</h3>
+    <p>
+        Le stress et la souffrance empêchent de se concentrer, d’apprendre,
+        de rêver et de se projeter dans l’avenir.
+    </p>
+</section>
+
+<section>
+    <h2>Conclusion : chacun a un rôle à jouer</h2>
+    <p>
+        Le harcèlement scolaire n’est jamais acceptable.
+        Parler, demander de l’aide, soutenir une victime
+        sont des actes de courage.
+    </p>
+    <p>
+        Une école bienveillante est une école où chacun se sent en sécurité,
+        respecté et écouté.
+    </p>
+</section>
+
+<footer>
+    <p>Projet scolaire – Travail de prise de conscience sur le harcèlement scolaire</p>
+</footer>
+
+</body>
+</html>
